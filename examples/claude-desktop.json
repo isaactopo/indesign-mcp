@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "indesign": {
+      "command": "/absolute/path/to/node",
+      "args": [
+        "/absolute/path/to/InDesign/src/cli.js"
+      ]
+    }
+  }
+}

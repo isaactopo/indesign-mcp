@@ -1,0 +1,29 @@
+{
+  "claudeDesktop": {
+    "mcpServers": {
+      "indesign": {
+        "command": "/absolute/path/to/node",
+        "args": [
+          "/absolute/path/to/InDesign/src/cli.js"
+        ]
+      }
+    }
+  },
+  "opencode": {
+    "$schema": "https://opencode.ai/config.json",
+    "mcp": {
+      "servers": {
+        "indesign": {
+          "type": "local",
+          "command": [
+            "/absolute/path/to/node",
+            "/absolute/path/to/InDesign/src/cli.js"
+          ],
+          "timeout": {
+            "execution": 180000
+          }
+        }
+      }
+    }
+  }
+}

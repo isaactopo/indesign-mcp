@@ -1,0 +1,28 @@
+{
+  "name": "indesign-mcp",
+  "version": "0.2.0",
+  "description": "Adobe InDesign desktop automation over MCP for ChatGPT, Claude and OpenCode",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "indesign-mcp": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "start:http": "node src/cli.js --http",
+    "test": "node --test \"test/*.test.js\"",
+    "check": "node --check src/cli.js && node --check src/server.js && node --check src/bridge.js && node --check src/worker.js && node --check src/http.js && node --check src/shared.js && node --check src/tools.js && node --check src/layout-tools.js && node --check src/auth.js",
+    "smoke": "node scripts/smoke.js && node scripts/smoke-layout.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "express": "^5.1.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "acorn": "^8.14.0"
+  }
+}
