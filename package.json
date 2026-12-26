@@ -4,6 +4,7 @@
   "description": "Adobe InDesign desktop automation over MCP for ChatGPT, Claude and OpenCode",
   "type": "module",
   "private": true,
+  "license": "MIT",
   "bin": {
     "indesign-mcp": "src/cli.js"
   },
